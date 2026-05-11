@@ -1,16 +1,87 @@
-# React + Vite
+# React Dog Gallery & Card Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This project is a responsive React application built using Vite and Tailwind CSS. It allows users to generate random dog images using the Dog CEO API and display them inside dynamic cards. Users can add and remove images, and all images are stored in localStorage so the data remains available even after refreshing the page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+# Problem Statement
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Managing dynamic image rendering and persistent storage in React can be challenging for beginners. The goal of this project was to:
 
-## Expanding the ESLint configuration
+* Fetch random images from an external API
+* Display images dynamically inside responsive cards
+* Store data using localStorage
+* Allow users to remove images dynamically
+* Improve performance using lazy loading and optimized rendering
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# Features
+
+* Random dog image generation using API
+* Dynamic card rendering
+* Add and remove image functionality
+* Data persistence with localStorage
+* Responsive UI design
+* Optimized image loading with lazy loading
+* Smooth user interaction using Tailwind CSS
+
+---
+
+# Technologies Used
+
+## Frontend
+
+* React.js
+* Vite
+* Tailwind CSS
+* JavaScript (ES6+)
+
+## API
+
+* Dog CEO API
+
+## Storage
+
+* localStorage
+
+---
+
+# Performance Optimizations
+
+* Lazy loading images
+* Optimized rendering
+* Limited image storage
+* Responsive layout design
+
+---
+
+# Installation
+
+```bash
+git clone https://github.com/codewithgourav2004/gallery-app.git
+
+cd gallery-app
+
+npm install
+
+npm run dev
+```
+
+---
+
+# Future Improvements
+
+* Add dark mode
+* Add image download feature
+* Add animations using Framer Motion
+* Backend integration for permanent storage
+
+---
+
+# Author
+
+Gourav Kumar
+MERN Stack Developer
